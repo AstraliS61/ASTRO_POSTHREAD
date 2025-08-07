@@ -1,0 +1,6 @@
+python-dotenv
+requests
+python-telegram-bot
+beautifulsoup4
+pandas
+numpy
