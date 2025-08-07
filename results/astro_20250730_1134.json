@@ -1,0 +1,100 @@
+{
+  "generated_posts": [
+    {
+      "original_post": {
+        "text": "Стрельцов ждет финансовый прорыв в четверг! 🔥 #гороскоп #астрология",
+        "likes": 250,
+        "comments": 30,
+        "url": "https://example.com/post1",
+        "hashtags": [
+          "гороскоп",
+          "астрология"
+        ]
+      },
+      "analysis": {},
+      "generated_content": "```\n[АстроПровокатор]\nЭй, Стрельцы, не расслабляйтесь! Финансовый прорыв в четверг? Да не смешите мои звезды! 💸 Вы же сами себе мешаете! Хочешь узнать, как именно твой знак облажается? ЖМИ СЮДА -> https://t.me/ASTROARD_bot?utm_source=threads&utm_medium=social&utm_campaign=astro_20250730&yclid=ik3bfVIgQZv3GDKfXTGnY13xKsLW4l3s! Или продолжай надеяться на удачу, как всегда! 😂\n```"
+    },
+    {
+      "original_post": {
+        "text": "Рыбы, хватит ныть! Ваши слезы – не вода для Козерога! #астрология #зодиак",
+        "likes": 180,
+        "comments": 45,
+        "url": "https://example.com/post2",
+        "hashtags": [
+          "астрология",
+          "зодиак"
+        ]
+      },
+      "analysis": {},
+      "generated_content": "```\n[АстроПровокатор]\nЭй, Рыбы, хватит ныть! Ваши слезы – не вода для Козерога! 😂 Да, вы чувственные, но иногда просто бесите! Хочешь узнать, как именно твой знак облажается? ЖМИ СЮДА -> https://t.me/ASTROARD_bot?utm_source=threads&utm_medium=social&utm_campaign=astro_20250730&yclid=E3kkbULCaAT8azYo7TMNAif2ya9dmK2l! Или продолжай плавать в своих эмоциях, как обычно! 😜\n```"
+    }
+  ],
+  "analysis": {
+    "top_posts": [
+      {
+        "text": "Стрельцов ждет финансовый прорыв в четверг! 🔥 #гороскоп #астрология",
+        "likes": 250,
+        "comments": 30,
+        "url": "https://example.com/post1",
+        "hashtags": [
+          "гороскоп",
+          "астрология"
+        ],
+        "engagement": 162.0,
+        "text_length": 67
+      },
+      {
+        "text": "Рыбы, хватит ныть! Ваши слезы – не вода для Козерога! #астрология #зодиак",
+        "likes": 180,
+        "comments": 45,
+        "url": "https://example.com/post2",
+        "hashtags": [
+          "астрология",
+          "зодиак"
+        ],
+        "engagement": 126.0,
+        "text_length": 73
+      }
+    ],
+    "hashtag_analysis": {
+      "астрология": {
+        "count": 2,
+        "avg_likes": 215.0,
+        "max_engagement": 162.0
+      },
+      "гороскоп": {
+        "count": 1,
+        "avg_likes": 250.0,
+        "max_engagement": 162.0
+      },
+      "зодиак": {
+        "count": 1,
+        "avg_likes": 180.0,
+        "max_engagement": 126.0
+      }
+    },
+    "length_correlation": {
+      "text_length": {
+        "text_length": 1.0,
+        "likes": -1.0,
+        "comments": 1.0
+      },
+      "likes": {
+        "text_length": -1.0,
+        "likes": 1.0,
+        "comments": -1.0
+      },
+      "comments": {
+        "text_length": 1.0,
+        "likes": -1.0,
+        "comments": 1.0
+      }
+    },
+    "stats": {
+      "total_posts": 2,
+      "avg_likes": 215.0,
+      "avg_comments": 37.5
+    }
+  },
+  "timestamp": "20250730_1134"
+}

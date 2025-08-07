@@ -1,0 +1,150 @@
+{
+  "generated_posts": [
+    {
+      "original_post": {
+        "text": "Стрельцов ждет финансовый прорыв в четверг! 🔥 #гороскоп #астрология",
+        "likes": 250,
+        "comments": 30,
+        "url": "https://example.com/post1",
+        "hashtags": [
+          "гороскоп",
+          "астрология"
+        ]
+      },
+      "analysis": {
+        "emotional_triggers": [
+          "**"
+        ],
+        "content_structure": "**",
+        "unique_elements": [
+          "**"
+        ]
+      },
+      "generated_content": "**Оглушающий вопрос**\n\nСкорпион, сколько можно врать про \"глубокие чувства\"? Да вы просто манипуляторы! 😤 Астрология – это не оправдание для ваших игр! Я, как Стрелец, знаю, что вы просто боитесь открыться. Хотите узнать, как ваши \"глубокие чувства\" на самом деле выглядят? ЖМИ СЮДА -> [https://t.me/ASTROARD_bot?utm_source=telegram&utm_medium=astro_post&utm_campaign=astro_20250801]! Не бойтесь правды, Козерог!"
+    },
+    {
+      "original_post": {
+        "text": "Рыбы, хватит ныть! Ваши слезы – не вода для Козерога! #астрология #зодиак",
+        "likes": 180,
+        "comments": 45,
+        "url": "https://example.com/post2",
+        "hashtags": [
+          "астрология",
+          "зодиак"
+        ]
+      },
+      "analysis": {
+        "emotional_triggers": [
+          "**"
+        ],
+        "content_structure": "**",
+        "unique_elements": [
+          "**"
+        ]
+      },
+      "generated_content": "**Мясо**\n\nРыбы, давайте честно: ваши слезы не спасут мир, а только сделают его мокрым! 😂 90% из вас просто ищут повод для жалости. Я, как Стрелец, знаю, что жизнь – это не драма, а комедия! Хочешь знать, как твой знак может перестать ныть и начать действовать? ЖМИ СЮДА -> [https://t.me/ASTROARD_bot?utm_source=telegram&utm_medium=astro_post&utm_campaign=astro_20250801]! Или продолжай плавать в своих слезах, Рыба! 🐟"
+    },
+    {
+      "original_post": {
+        "text": "Водолеи, готовьтесь к неожиданным поворотам судьбы! #гороскоп #предсказания",
+        "likes": 320,
+        "comments": 52,
+        "url": "https://example.com/post3",
+        "hashtags": [
+          "гороскоп",
+          "предсказания"
+        ]
+      },
+      "analysis": {
+        "emotional_triggers": [
+          "**"
+        ],
+        "content_structure": "**",
+        "unique_elements": [
+          "**"
+        ]
+      },
+      "generated_content": "**Тред-Взрыв**\n\nВодолеи, готовьтесь к неожиданным поворотам судьбы! 😱 Ваши странности сегодня могут сыграть вам на руку, но не забывайте, что иногда вы сами себе ставите палки в колеса! 😂 Хватит мечтать о будущем – пора действовать! Какой сюрприз ждёт тебя? Хочешь узнать, как обойти все подводные камни? ЖМИ СЮДА -> [https://t.me/ASTROARD_bot?utm_source=telegram&utm_medium=astro_post&utm_campaign=astro_20250801]! Или продолжай плавать в своих мечтах, Водолей! 🌊"
+    }
+  ],
+  "analysis": {
+    "top_posts": [
+      {
+        "text": "Водолеи, готовьтесь к неожиданным поворотам судьбы! #гороскоп #предсказания",
+        "likes": 320,
+        "comments": 52,
+        "url": "https://example.com/post3",
+        "hashtags": [
+          "гороскоп",
+          "предсказания"
+        ],
+        "engagement": 212.8,
+        "text_length": 75
+      },
+      {
+        "text": "Стрельцов ждет финансовый прорыв в четверг! 🔥 #гороскоп #астрология",
+        "likes": 250,
+        "comments": 30,
+        "url": "https://example.com/post1",
+        "hashtags": [
+          "гороскоп",
+          "астрология"
+        ],
+        "engagement": 162.0,
+        "text_length": 67
+      },
+      {
+        "text": "Рыбы, хватит ныть! Ваши слезы – не вода для Козерога! #астрология #зодиак",
+        "likes": 180,
+        "comments": 45,
+        "url": "https://example.com/post2",
+        "hashtags": [
+          "астрология",
+          "зодиак"
+        ],
+        "engagement": 126.0,
+        "text_length": 73
+      }
+    ],
+    "hashtag_analysis": {
+      "астрология": {
+        "count": 2,
+        "avg_likes": 215.0,
+        "max_engagement": 162.0
+      },
+      "гороскоп": {
+        "count": 2,
+        "avg_likes": 285.0,
+        "max_engagement": 212.8
+      },
+      "зодиак": {
+        "count": 1,
+        "avg_likes": 180.0,
+        "max_engagement": 126.0
+      }
+    },
+    "length_correlation": {
+      "text_length": {
+        "text_length": 1.0,
+        "likes": 0.2401922307076308,
+        "comments": 0.9972562318087913
+      },
+      "likes": {
+        "text_length": 0.2401922307076308,
+        "likes": 1.0,
+        "comments": 0.3113931585768114
+      },
+      "comments": {
+        "text_length": 0.9972562318087913,
+        "likes": 0.3113931585768114,
+        "comments": 1.0
+      }
+    },
+    "stats": {
+      "total_posts": 3,
+      "avg_likes": 250.0,
+      "avg_comments": 42.333333333333336
+    }
+  },
+  "timestamp": "20250801_1601"
+}
